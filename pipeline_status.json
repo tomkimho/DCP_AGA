@@ -1,55 +1,55 @@
 {
   "agent": "paper_searcher",
   "status": "idle",
-  "last_run": "2026-12-14T08:55:54.733913",
+  "last_run": "2026-12-15T14:55:54.648222",
   "papers_found": 0,
   "papers_downloaded": 0,
   "papers_skipped": 0,
   "overall_status": "completed",
-  "start_time": "2026-12-14T08:55:54.733913",
+  "start_time": "2026-12-15T14:55:54.648222",
   "errors": [],
-  "steps_completed": 10,
-  "total_steps": 10,
+  "steps_completed": 8,
+  "total_steps": 8,
   "current_step": "파이프라인 최종 정리",
   "step_details": {
     "PubMed 논문 수집": {
       "status": "completed",
-      "timestamp": "2026-12-14T08:55:55.125729",
+      "timestamp": "2026-12-15T14:55:54.951692",
       "details": {}
     },
     "특허 자동 수집": {
       "status": "completed",
-      "timestamp": "2026-12-14T08:55:57.402563",
+      "timestamp": "2026-12-15T14:55:59.524534",
       "details": {}
     },
     "BioRxiv 사전인쇄 수집": {
       "status": "completed",
-      "timestamp": "2026-12-14T09:01:28.313051",
+      "timestamp": "2026-12-15T15:06:34.339195",
       "details": {}
     },
     "PDF 텍스트 추출": {
       "status": "completed",
-      "timestamp": "2026-12-14T09:01:28.401218",
+      "timestamp": "2026-12-15T15:06:34.426996",
       "details": {}
     },
     "정보 AI 분석": {
       "status": "completed",
-      "timestamp": "2026-12-14T09:01:30.271613",
+      "timestamp": "2026-12-15T15:06:36.271235",
       "details": {}
     },
     "화합물 구조 수집": {
       "status": "completed",
-      "timestamp": "2026-12-14T09:01:30.950284",
+      "timestamp": "2026-12-15T15:06:36.950888",
       "details": {}
     },
     "바이오마커 분석": {
       "status": "completed",
-      "timestamp": "2026-12-14T09:01:34.391480",
+      "timestamp": "2026-12-15T15:06:37.539339",
       "details": {}
     },
     "파이프라인 최종 정리": {
       "status": "completed",
-      "timestamp": "2026-12-14T09:01:34.392751",
+      "timestamp": "2026-12-15T15:06:37.541085",
       "details": {}
     },
     "지능형 패턴 분석": {
@@ -66,42 +66,42 @@
   "steps": {
     "05_pubmed": {
       "status": "completed",
-      "timestamp": "2026-12-14T08:55:55.125729",
+      "timestamp": "2026-12-15T14:55:54.951692",
       "details": {}
     },
     "06_특허": {
       "status": "completed",
-      "timestamp": "2026-12-14T08:55:57.402563",
+      "timestamp": "2026-12-15T14:55:59.524534",
       "details": {}
     },
     "07_biorxiv": {
       "status": "completed",
-      "timestamp": "2026-12-14T09:01:28.313051",
+      "timestamp": "2026-12-15T15:06:34.339195",
       "details": {}
     },
     "01_pdf": {
       "status": "completed",
-      "timestamp": "2026-12-14T09:01:28.401218",
+      "timestamp": "2026-12-15T15:06:34.426996",
       "details": {}
     },
     "02_정보추출": {
       "status": "completed",
-      "timestamp": "2026-12-14T09:01:30.271613",
+      "timestamp": "2026-12-15T15:06:36.271235",
       "details": {}
     },
     "03_화합물": {
       "status": "completed",
-      "timestamp": "2026-12-14T09:01:30.950284",
+      "timestamp": "2026-12-15T15:06:36.950888",
       "details": {}
     },
     "12_바이오마커": {
       "status": "completed",
-      "timestamp": "2026-12-14T09:01:34.391480",
+      "timestamp": "2026-12-15T15:06:37.539339",
       "details": {}
     },
     "파이프라인 최종 정리": {
       "status": "completed",
-      "timestamp": "2026-12-14T09:01:34.392751",
+      "timestamp": "2026-12-15T15:06:37.541085",
       "details": {}
     },
     "10_패턴분석": {
@@ -123,5 +123,5 @@
     "pdf_downloaded": 1,
     "abstract_only": 15
   },
-  "end_time": "2026-12-14T09:01:34.392902"
+  "end_time": "2026-12-15T15:06:37.541269"
 }
