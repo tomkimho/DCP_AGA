@@ -1,6 +1,6 @@
 {
   "agent": "biorxiv_searcher",
-  "status": "completed",
-  "last_run": "2026-12-18 23:30:36",
-  "papers_found": 1
+  "status": "no_results",
+  "last_run": "2026-12-19 22:55:07",
+  "papers_found": 0
 }
